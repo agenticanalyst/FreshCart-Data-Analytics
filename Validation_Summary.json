@@ -1,0 +1,16 @@
+{
+  "raw_rows": 2657,
+  "raw_columns": 12,
+  "exact_duplicates_removed": 57,
+  "blank_quantity_rows_removed": 23,
+  "rows_after_quantity_drop": 2634,
+  "final_clean_rows": 2577,
+  "initial_unique_order_ids": 2600,
+  "final_unique_order_ids": 2577,
+  "duplicate_order_ids_remaining": 0,
+  "date_parse_failures": 0,
+  "unmatched_product_names": [],
+  "revenue": 809220.15,
+  "profit": 103087.15,
+  "margin_pct": 12.74
+}
